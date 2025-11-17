@@ -1,0 +1,5 @@
+Exercício 3 - Ordenação Alfabética de Nomes
+
+Elabore um programa que, dada uma lista de 5 nomes, coloque-os em ordem alfabética. Utilize a função strcpy(destino, origem).
+
+Conceitos: strings, arrays de strings, ordenação, strcpy, strcmp, algoritmos de ordenação

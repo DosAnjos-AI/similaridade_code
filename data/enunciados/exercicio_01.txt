@@ -1,0 +1,7 @@
+Exercício 1 - Validação de Senha com strcmp
+
+Sabendo que a função strcmp compara duas strings s1 e s2 (se as duas forem idênticas, a função retorna zero). Elabore um programa que peça ao usuário uma senha e compare-a com sua senha previamente definida para verificar se a senha digitada é válida ou não, ou seja, se a senha digitada confere com a senha pré-estabelecida. 
+
+Sintaxe: strcmp(var1,var2).
+
+Conceitos: strings, strcmp, comparação de strings, validação

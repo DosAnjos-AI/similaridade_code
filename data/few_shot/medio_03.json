@@ -1,0 +1,8 @@
+{
+  "enunciado": "Crie um programa que leia uma matriz 3x3 de números inteiros e calcule a soma da diagonal principal e da diagonal secundária.",
+  "dificuldade": "Médio",
+  "justificativa": "Requer compreensão de matrizes bidimensionais e lógica de acesso a diagonais",
+  "conceitos": ["matrizes", "loops aninhados", "indexação 2D", "operações aritméticas"],
+  "linhas_esperadas": 22,
+  "complexidade_cognitiva": "média"
+}

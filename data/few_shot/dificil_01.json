@@ -1,0 +1,8 @@
+{
+  "enunciado": "Implemente o algoritmo de ordenação QuickSort para ordenar um vetor de números inteiros em ordem crescente.",
+  "dificuldade": "Difícil",
+  "justificativa": "Requer compreensão de recursão, particionamento e algoritmos de ordenação complexos",
+  "conceitos": ["recursão", "algoritmos de ordenação", "particionamento", "ponteiros/índices"],
+  "linhas_esperadas": 35,
+  "complexidade_cognitiva": "alta"
+}

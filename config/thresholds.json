@@ -1,0 +1,20 @@
+{
+  "Facil": {
+    "sim_equivalente": 0.98,
+    "sim_similar": 0.92,
+    "z_equivalente": 2.5,
+    "z_similar": 1.8
+  },
+  "Medio": {
+    "sim_equivalente": 0.95,
+    "sim_similar": 0.85,
+    "z_equivalente": 2.0,
+    "z_similar": 1.5
+  },
+  "Dificil": {
+    "sim_equivalente": 0.92,
+    "sim_similar": 0.80,
+    "z_equivalente": 1.8,
+    "z_similar": 1.3
+  }
+}

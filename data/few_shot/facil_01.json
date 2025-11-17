@@ -1,0 +1,8 @@
+{
+  "enunciado": "Faça um programa que leia dois números inteiros e imprima a soma deles.",
+  "dificuldade": "Fácil",
+  "justificativa": "Exercício básico envolvendo apenas entrada, operação aritmética simples e saída",
+  "conceitos": ["entrada/saída", "variáveis", "operações aritméticas"],
+  "linhas_esperadas": 8,
+  "complexidade_cognitiva": "baixa"
+}

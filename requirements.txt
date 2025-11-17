@@ -1,0 +1,5 @@
+groq
+pytest
+python-dotenv
+pandas
+tqdm

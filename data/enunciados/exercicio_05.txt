@@ -1,0 +1,5 @@
+Exercício 5 - Impressão Reversa de String
+
+Elabore um programa para ler um nome do teclado. Imprima o nome como foi lido e também imprima o nome de trás para a frente. Tente não usar string ou vetor auxiliar.
+
+Conceitos: strings, strlen, loops reversos, impressão reversa, manipulação in-place

@@ -1,0 +1,8 @@
+{
+  "enunciado": "Desenvolva um programa que verifique se uma string é um palíndromo, ignorando espaços e diferenças entre maiúsculas e minúsculas.",
+  "dificuldade": "Médio",
+  "justificativa": "Envolve manipulação de strings com múltiplas condições e comparações bidirecionais",
+  "conceitos": ["strings", "loops", "comparação", "normalização de texto"],
+  "linhas_esperadas": 25,
+  "complexidade_cognitiva": "média"
+}

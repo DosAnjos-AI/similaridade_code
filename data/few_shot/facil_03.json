@@ -1,0 +1,8 @@
+{
+  "enunciado": "Faça um programa que leia 5 números inteiros e imprima o maior deles.",
+  "dificuldade": "Fácil",
+  "justificativa": "Requer loop simples e comparação básica para encontrar o maior valor",
+  "conceitos": ["entrada/saída", "loop for", "comparação", "variável auxiliar"],
+  "linhas_esperadas": 12,
+  "complexidade_cognitiva": "baixa"
+}

@@ -1,0 +1,5 @@
+Exercício 2 - Comparação e Concatenação de Strings
+
+Leia duas strings. Se as strings forem iguais, escreva "STRINGS IGUAIS". Caso contrário, concatene as duas strings e imprima a string resultante.
+
+Conceitos: strings, strcmp, strcat, concatenação, comparação

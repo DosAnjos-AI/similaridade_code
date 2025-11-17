@@ -1,0 +1,8 @@
+{
+  "enunciado": "Faça um programa que leia um vetor de 10 números inteiros e imprima os elementos em ordem inversa.",
+  "dificuldade": "Médio",
+  "justificativa": "Requer manipulação de vetores e lógica de inversão de índices",
+  "conceitos": ["vetores/arrays", "loops", "indexação", "entrada/saída"],
+  "linhas_esperadas": 18,
+  "complexidade_cognitiva": "média"
+}

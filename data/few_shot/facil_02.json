@@ -1,0 +1,8 @@
+{
+  "enunciado": "Escreva um programa que leia um número inteiro e verifique se ele é par ou ímpar.",
+  "dificuldade": "Fácil",
+  "justificativa": "Usa apenas estrutura condicional simples e operador módulo",
+  "conceitos": ["entrada/saída", "if/else", "operador módulo"],
+  "linhas_esperadas": 10,
+  "complexidade_cognitiva": "baixa"
+}

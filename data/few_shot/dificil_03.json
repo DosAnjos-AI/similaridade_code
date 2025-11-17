@@ -1,0 +1,8 @@
+{
+  "enunciado": "Crie um programa que implemente uma calculadora de expressões aritméticas em notação polonesa reversa (RPN), suportando as operações básicas: adição, subtração, multiplicação e divisão.",
+  "dificuldade": "Difícil",
+  "justificativa": "Requer implementação de pilha, parsing de strings e avaliação de expressões complexas",
+  "conceitos": ["estrutura de dados (pilha)", "parsing", "manipulação de strings", "avaliação de expressões"],
+  "linhas_esperadas": 45,
+  "complexidade_cognitiva": "alta"
+}

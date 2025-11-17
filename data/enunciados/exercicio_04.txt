@@ -1,0 +1,5 @@
+Exercício 4 - Caracteres em Posições Ímpares
+
+Elabore um programa que, dada uma string imprima todos os caracteres que se encontram nas posições ímpares. Imprima também o nome digitado.
+
+Conceitos: strings, indexação, loops, operador módulo, posições ímpares

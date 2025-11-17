@@ -1,0 +1,7 @@
+Exercício 6 - Conversão Maiúsculas/Minúsculas
+
+Crie um programa que:
+a. possua uma função que transforma todos os caracteres de uma string em maiúsculos.
+b. possua uma função que transforma todos os caracteres de uma string em minúsculos.
+
+Conceitos: strings, funções, toupper, tolower, manipulação de caracteres, modularização

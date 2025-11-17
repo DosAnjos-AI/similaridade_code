@@ -1,0 +1,8 @@
+{
+  "enunciado": "Desenvolva um programa que calcule o n-ésimo número da sequência de Fibonacci usando recursão com memorização para otimizar o desempenho.",
+  "dificuldade": "Difícil",
+  "justificativa": "Combina recursão com técnicas de otimização e estruturas de dados auxiliares",
+  "conceitos": ["recursão", "memoização", "otimização", "arrays auxiliares"],
+  "linhas_esperadas": 30,
+  "complexidade_cognitiva": "alta"
+}
